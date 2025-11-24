@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Roboto&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <title>NunesStore Premium</title>
+</head>
+<body>
+  <!-- Hero Banner -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Roupas De Grife 2025</h1>
+      <p>Descubra tendências incríveis para você!</p>
+      <a href="#produtos" class="btn-hero">Ver Produtos</a>
+    </div>
+  </section>
+
+  <!-- Cabeçalho -->
+  <header>
+    <div class="logo"><h1></h1>NunesStore Premium</h1></div>
+    <nav>
+      <ul class="menu">
+        <li><a href="#" class="active" data-filter="todos">Todos</a></li>
+        <li><a href="#" data-filter="Blusa">Blusa</a></li>
+         <li><a href="#" data-filter="Calça">Calça</a></li>
+          <li><a href="#" data-filter="Boné">Boné</a></li>
+        <li><a href="#" data-filter="Tênis">Tênis</a></li>
+      </ul>
+    </nav>
+    <div class="menu-toggle">&#9776;</div>
+    <div class="cart-icon" id="cartIcon">
+      🛒 <span id="cartCount">0</span>
+    </div>
+  </header>
+
+  <!-- Produtos -->
+  <main>
+    <section class="produtos" id="produtos">
+      <div class="produto" data-categoria="Blusa" data-nome="Camisa Mizuno Branca" data-preco="79.90" data-descricao="Camisa Mizuno Branca 100% algodão, confortável e elegante." data-img="https://via.placeholder.com/400x500.png?text=Camisa+Branca">
+        <div class="etiqueta novo">Novo</div>
+        <img src="https://imgcentauro-a.akamaihd.net/800x800/97988301A6.jpg?text=Camisa+Mizuno+Branca" alt="Camisa Mizuno Branca">
+        <h3>Camisa Mizuno Branca</h3>
+        <p>R$ 79,90</p>
+      </div>
+      <div class="produto" data-categoria="Calça" data-nome="Calça Jogador Preta" data-preco="200,00" data-descricao="Calça Jogador Preta masculina, corte regular." data-img="https://via.placeholder.com/400x500.png?text=Cal%C3%A7a+Jeans">
+        <img src="https://acdn-us.mitiendanube.com/stores/005/385/654/products/whatsapp-image-2025-02-19-at-11-35-23-dfc71fb91120d6df8c17400640041191-1024-1024.webp?text=Cal%C3%A7a+Jeans" alt="Calça Jogador Preta">
+        <h3>Calça Jogador Preta</h3>
+        <p>R$ 200,00</p>
+      </div>
+      <div class="produto" data-categoria="Tênis" data-nome="Tênis Puma Shuffle" data-preco="299.90" data-descricao="Tênis Puma Shuffle elegante, ideal para eventos especiais." data-img="https://via.placeholder.com/400x500.png?text=Vestido+Vermelho">
+        <div class="etiqueta promocao">Promoção</div>
+        <img src="https://imgcentauro-a.akamaihd.net/800x800/99073302A9.jpg?text=Vestido+Vermelho" alt="Tênis Puma Shuffle">
+        <h3>Tênis Puma Shuffle</h3>
+        <p>R$ 299,90</p>
+      </div>
+      <div class="produto" data-categoria="Boné" data-nome="Boné Da Lacoste Preto" data-preco="80,00" data-descricao="Boné Da Lacoste Preto, ótima qualidade por preço acessível." data-img="https://via.placeholder.com/800x800.png?text=Blusa+Promo">
+        <div class="etiqueta promocao">Promoção</div>
+        <img src="https://static.prospin.com.br/media/catalog/product/cache/6e59e4946046b080cb91aa3230980e44/r/k/rk4312-031-bone-lacoste-rk4312-core-essentials-em-sarja-unis-preto.jpg?text=Blusa+Promo" alt="Boné Da Lacoste Preto">
+        <h3>Boné Da Lacoste Preto</h3>
+        <p>R$ 80,00</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal do produto -->
+  <div class="modal" id="modalProduto">
+    <div class="modal-content">
+      <span class="fechar">&times;</span>
+      <div class="modal-img-container">
+        <img id="modalImg" src="" alt="">
+      </div>
+      <h3 id="modalNome"></h3>
+      <p id="modalDescricao"></p>
+      <p id="modalPreco"></p>
+      <button id="btnComprarModal">Adicionar ao Carrinho</button>
+    </div>
+  </div>
+
+  <!-- Carrinho flutuante -->
+  <aside class="carrinho" id="carrinho">
+    <h2>Carrinho</h2>
+    <ul id="listaCarrinho"></ul>
+    <p>Total: R$ <span id="total">0.00</span></p>
+    <button onclick="finalizarCompra()">Finalizar Compra</button>
+  </aside>
+
+  <footer>
+    <p>© 2025 LojaFashion. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

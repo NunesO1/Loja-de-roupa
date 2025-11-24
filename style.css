@@ -1,0 +1,70 @@
+/* Reset e fontes */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Roboto', sans-serif; background-color: #fdfdfd; color: #333; }
+
+/* Hero Banner */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://via.placeholder.com/1200x400.png?text=LojaFashion') center/cover no-repeat;
+  height: 400px; display: flex; justify-content: center; align-items: center; text-align: center; color: #fff;
+}
+.hero h1 { font-family: 'Poppins', sans-serif; font-size: 48px; margin-bottom: 10px; }
+.hero p { font-size: 20px; margin-bottom: 20px; }
+.btn-hero { padding: 12px 30px; background-color: #ff6f61; color: #fff; text-decoration: none; border-radius: 5px; font-weight: 600; transition: 0.3s; }
+.btn-hero:hover { background-color: #ff3b2e; }
+
+/* Cabeçalho */
+header { display: flex; justify-content: space-between; align-items: center; background-color: #222; color: #fff; padding: 15px 30px; position: sticky; top: 0; z-index: 1000; }
+header .logo h1 { font-family: 'Poppins', sans-serif; font-size: 24px; }
+nav ul.menu { display: flex; list-style: none; }
+nav ul.menu li { margin: 0 10px; }
+nav ul.menu li a { color: #fff; text-decoration: none; font-weight: bold; padding: 5px 10px; transition: 0.3s; }
+nav ul.menu li a.active, nav ul.menu li a:hover { background-color: #fff; color: #222; border-radius: 5px; }
+.menu-toggle { display: none; font-size: 28px; cursor: pointer; }
+.cart-icon { position: relative; cursor: pointer; font-size: 20px; margin-left: 20px; }
+.cart-icon span { background: red; color: #fff; border-radius: 50%; padding: 2px 6px; font-size: 12px; position: absolute; top: -8px; right: -10px; }
+
+/* Produtos */
+.produtos { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; padding: 20px; }
+.produto { background-color: #fff; padding: 15px; border-radius: 10px; text-align: center; box-shadow: 0 6px 15px rgba(0,0,0,0.1); transition: transform 0.3s, box-shadow 0.3s; cursor: pointer; position: relative; }
+.produto img { width: 100%; height: auto; margin-bottom: 10px; border-radius: 5px; transition: transform 0.3s; }
+.produto:hover img { transform: scale(1.05); }
+.produto h3 { margin-bottom: 5px; font-family: 'Poppins', sans-serif; }
+.produto p { font-weight: bold; margin-bottom: 10px; }
+
+/* Etiquetas */
+.etiqueta { position: absolute; top: 10px; left: 10px; padding: 5px 10px; color: #fff; font-size: 12px; font-weight: bold; border-radius: 3px; }
+.novo { background-color: #4caf50; }
+.promocao { background-color: #ff3b2e; }
+
+/* Modal */
+.modal { display: none; position: fixed; z-index: 2000; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.6); }
+.modal-content { background-color: #fff; margin: 50px auto; padding: 20px; border-radius: 10px; width: 90%; max-width: 500px; text-align: center; position: relative; }
+.modal-img-container { overflow: hidden; border-radius: 10px; }
+.modal-img-container img { width: 100%; transition: transform 0.3s; }
+.modal-img-container img:hover { transform: scale(1.2); }
+.modal-content h3 { margin-bottom: 10px; }
+.modal-content p { margin-bottom: 10px; }
+.modal-content button { padding: 10px 20px; background-color: #ff6f61; color: #fff; border: none; cursor: pointer; border-radius: 5px; font-weight: 600; transition: 0.3s; }
+.modal-content button:hover { background-color: #ff3b2e; }
+.modal-content .fechar { position: absolute; top: 10px; right: 15px; font-size: 28px; cursor: pointer; }
+
+/* Carrinho */
+.carrinho { position: fixed; top: 100px; right: 20px; background-color: #fff; border: 1px solid #ccc; padding: 15px; width: 300px; border-radius: 10px; box-shadow: 0px 4px 10px rgba(0,0,0,0.2); z-index: 1000; }
+.carrinho h2 { margin-bottom: 10px; font-family: 'Poppins', sans-serif; }
+.carrinho ul { list-style: none; margin-bottom: 10px; max-height: 300px; overflow-y: auto; }
+.carrinho li { display: flex; justify-content: space-between; align-items: center; margin-bottom: 5px; font-size: 14px; }
+.carrinho li img { width: 40px; height: 40px; object-fit: cover; margin-right: 10px; border-radius: 5px; }
+.carrinho li button { background: red; border: none; color: #fff; cursor: pointer; padding: 2px 6px; border-radius: 3px; }
+.carrinho button { width: 100%; padding: 10px; background-color: #ff6f61; color: #fff; border: none; cursor: pointer; border-radius: 5px; font-weight: 600; transition: 0.3s; }
+.carrinho button:hover { background-color: #ff3b2e; }
+
+/* Rodapé */
+footer { background-color: #222; color: #fff; text-align: center; padding: 15px; margin-top: 20px; }
+
+/* Responsividade */
+@media(max-width: 768px) {
+  nav ul.menu { display: none; flex-direction: column; background-color: #222; position: absolute; top: 60px; right: 0; width: 200px; border-radius: 5px; }
+  nav ul.menu.show { display: flex; }
+  .menu-toggle { display: block; }
+  .carrinho { top: auto; bottom: 20px; right: 20px; width: 250px; }
+}
